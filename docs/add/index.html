@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>You're invited to Fridge</title>
+<meta name="description" content="A friend wants to put their photos on your Home Screen, and yours on theirs.">
+<meta property="og:title" content="Put me on your Fridge"><meta property="og:description" content="My photos land on your Home Screen, yours on mine."><meta property="og:image" content="https://shimondeitel.github.io/fridge-app/icon.png">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../style.css"></head><body><main>
+<img class="logo" src="../icon.png" alt="Fridge app icon">
+<h1 id="title">You're invited to Fridge</h1>
+<p id="lead">Your friend wants their photos on your Home Screen, and yours on theirs.</p>
+<a class="btn" id="open" href="#">Open in Fridge</a>
+<a class="btn ghost" href="https://apps.apple.com/app/id6841226776">Get Fridge</a>
+<h2>New to Fridge?</h2>
+<ol class="steps"><li>Tap Get Fridge and install it.</li><li>Open Fridge once and pick your name.</li><li>Come back to this message and tap the link again, then Open in Fridge.</li></ol>
+<footer><a href="../">About Fridge</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></footer>
+</main><script>
+var q=new URLSearchParams((location.hash||"").replace(/^#/,""));var u=q.get("u"),n=(q.get("n")||"").slice(0,24);
+if(u){var safe=n.replace(/[<>&"]/g,"");if(safe){document.getElementById("title").textContent=safe+" wants you on their Fridge";document.getElementById("lead").textContent=safe+"'s photos will land on your Home Screen, and yours on theirs.";}
+document.getElementById("open").href="fridgeapp://add?u="+encodeURIComponent(u)+"&n="+encodeURIComponent(n);}
+else{document.getElementById("open").style.display="none";}
+</script></body></html>

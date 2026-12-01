@@ -1,0 +1,3 @@
+/* Push alerts iCloud sends (the name is filled in from the record). */
+"REQ_ALERT" = "%@ wants to be on your Fridge";
+"ACC_ALERT" = "%@ said yes. You're on each other's Fridge now.";

@@ -1,0 +1,8 @@
+Fridge.xcodeproj/
+App/Info.plist
+Widget/Info.plist
+Notify/Info.plist
+*.entitlements
+.DS_Store
+build/
+DerivedData/

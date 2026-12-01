@@ -1,0 +1,19 @@
+:root{--paper:#f4efe6;--card:#fefdfa;--ink:#1c1c1f;--muted:#6f6a63;--red:#f04f38}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--card:#fefdfa;--ink:#f3efe8;--muted:#a59f96}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Rounded","Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 24px 64px}
+h1{font-size:44px;line-height:1.05;font-weight:900;letter-spacing:-.02em;margin:18px 0 12px}
+h2{font-size:24px;font-weight:800;margin:36px 0 8px}
+p,li{color:var(--muted)}a{color:var(--red);font-weight:700}
+.logo{width:88px;height:88px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:16px 28px;border-radius:999px;margin:8px 8px 8px 0}
+.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red)}
+.cards{display:flex;gap:18px;justify-content:center;margin:36px 0 12px}
+.card{background:var(--card);padding:10px 10px 34px;width:150px;box-shadow:0 10px 24px rgba(0,0,0,.18);border-radius:4px;position:relative}
+.card .ph{aspect-ratio:1;border-radius:2px}.card span{position:absolute;bottom:7px;left:0;right:0;text-align:center;color:#1c1c1f;font:700 15px "Noteworthy","Marker Felt",cursive}
+.card:nth-child(1){transform:rotate(-6deg)}.card:nth-child(2){transform:rotate(3deg) translateY(-8px)}.card:nth-child(3){transform:rotate(-2deg)}
+.card:before{content:"";position:absolute;top:-6px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--red);box-shadow:0 2px 3px rgba(0,0,0,.3)}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;margin:12px 0;padding-left:44px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;text-align:center;line-height:30px}
+footer{margin-top:48px;font-size:14px;color:var(--muted)}footer a{margin-right:14px}
+.doc p,.doc li{color:var(--ink)}.doc h1{font-size:34px}
