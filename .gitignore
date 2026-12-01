@@ -6,3 +6,4 @@ Notify/Info.plist
 .DS_Store
 build/
 DerivedData/
+tools/store/
